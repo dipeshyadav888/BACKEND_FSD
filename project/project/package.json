@@ -9,10 +9,10 @@
     "lint": "oxlint",
     "preview": "vite preview"
   },
-  "dependencies": {
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
-  },
+  // "dependencies": {
+  //   "react": "^19.2.7",
+  //   "react-dom": "^19.2.7"
+  // },
   "devDependencies": {
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
