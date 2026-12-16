@@ -8,7 +8,7 @@ dist/
 build/
 *.local
 
-# Logs
+# Logs project
 logs/
 *.log
 npm-debug.log*
